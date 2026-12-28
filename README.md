@@ -22,16 +22,16 @@ Sales and profit analysis of 3,000 orders from 8 Indian states (2025-2026).
 
 ## Charts
 ### Monthly Sales Trend
-![Monthly sales trend](monthly_sales_trend.jpeg)
+![Monthly sales trend](Monthly_sales_trend.jpeg)
 
 ### Sales by State
-![Sales by state](sales_by_state.jpeg)
+![Sales by state](Sales_by_state.jpeg)
 
 ### Sales by Region
-![Sales by region](sales_by_region.jpeg)
+![Sales by region](Sales_by_region.jpeg)
 
 ### Profit by Sub-Category
-![Profit by subcategory](profit_by_subcategory.jpeg)
+![Profit by subcategory](Profit by subcategory.jpeg)
 
 Colour shows Category: blue = Electronics, orange = Furniture, red = Office Supplies.
 
