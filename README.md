@@ -4,7 +4,7 @@ Sales and profit analysis of 3,000 orders from 8 Indian states (2025-2026).
 
 > The dataset is **synthetic**, created for practice. The findings do not describe a real business.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Objective
 - How do sales change over time?
@@ -22,16 +22,16 @@ Sales and profit analysis of 3,000 orders from 8 Indian states (2025-2026).
 
 ## Charts
 ### Monthly Sales Trend
-![Monthly Sales Trend](monthly_sales_trend.png)
+![Monthly sales trend](monthly_sales_trend.png)
 
 ### Sales by State
-![Sales by State](sales_by_state.png)
+![Sales by state](sales_by_state.png)
 
 ### Sales by Region
-![Sales by Region](sales_by_region.png)
+![Sales by region](sales_by_region.png)
 
 ### Profit by Sub-Category
-![Profit by Sub-Category](profit_by_subcategory.png)
+![Profit by subcategory](profit_by_subcategory.png)
 
 Colour shows Category: blue = Electronics, orange = Furniture, red = Office Supplies.
 
