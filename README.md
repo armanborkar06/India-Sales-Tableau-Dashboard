@@ -1,10 +1,10 @@
-# India Sales Performance Dashboard (Tableau)
+# India Sales Performance Dashboard (Tableau) 
 
 Sales and profit analysis of 3,000 orders from 8 Indian states (2025-2026).
 
 > The dataset is **synthetic**, created for practice. The findings do not describe a real business.
 
-![Dashboard](Dashboard.jpng)
+![Dashboard](Dashboard.jpeg)
 
 ## Objective
 - How do sales change over time?
@@ -22,16 +22,16 @@ Sales and profit analysis of 3,000 orders from 8 Indian states (2025-2026).
 
 ## Charts
 ### Monthly Sales Trend
-![Monthly sales trend](monthly_sales_trend.jpng)
+![Monthly sales trend](monthly_sales_trend.jpeg)
 
 ### Sales by State
-![Sales by state](sales_by_state.jpng)
+![Sales by state](sales_by_state.jpeg)
 
 ### Sales by Region
-![Sales by region](sales_by_region.jpng)
+![Sales by region](sales_by_region.jpeg)
 
 ### Profit by Sub-Category
-![Profit by subcategory](profit_by_subcategory.jpng)
+![Profit by subcategory](profit_by_subcategory.jpeg)
 
 Colour shows Category: blue = Electronics, orange = Furniture, red = Office Supplies.
 
